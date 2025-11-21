@@ -16,7 +16,7 @@ export default function Navbar() {
           <img
             src="/logo.png"
             alt="SolMédica"
-            className="h-16"
+            className="h-14"
           />
         </div>
 
